@@ -1,0 +1,30 @@
+# EMG (Delsys Trigno) modality: requirements for the Delsys Trigno -> LSL acquisition scripts (delsys_emg_lsl.py)
+# Python 3.12.9, 64-bit, Windows (versions taken from the working .venv)
+#
+# Install on the recording computer:
+#   py -3.12 -m venv .venv
+#   .venv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# NOT installable with pip (must be present separately):
+#   - .NET 8 runtime (Microsoft .NET Desktop/Runtime 8.x, x64). DelsysAPI.dll targets
+#     .NETCoreApp 8.0 and TrignoBase.py calls pythonnet.load("coreclr").
+#   - The resources/ folder (DelsysAPI.dll and its ~30 companion DLLs), git-ignored. Copy it
+#     into this folder by hand (see README.md).
+#   - The Delsys key and license: put them in configs/delsys.local.json (git-ignored),
+#     see configs/delsys.example.json and README.md in this folder.
+#   - liblsl ships inside the pylsl wheel (pylsl/lib/lsl.dll), so no separate install.
+
+# --- LSL streaming ---
+pylsl==1.18.2
+numpy==2.4.6            # required by pylsl
+
+# --- Delsys API bridge (.NET) ---
+pythonnet==3.0.5
+clr_loader==0.2.10      # required by pythonnet
+cffi==2.0.0             # required by clr_loader
+pycparser==3.0          # required by cffi
+
+# --- Optional: offline checks (DataViewer.py, EMG_XDF_Read). Uncomment if needed. ---
+# matplotlib==3.10.9
+# pyxdf==1.17.4

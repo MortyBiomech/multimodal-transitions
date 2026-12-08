@@ -1,0 +1,5 @@
+{
+  "_comment": "Template. Copy to delsys.local.json (git-ignored) and paste the real Delsys key and license. Never commit the real values.",
+  "key": "PASTE_DELSYS_KEY_HERE",
+  "license": "PASTE_DELSYS_LICENSE_XML_HERE"
+}
