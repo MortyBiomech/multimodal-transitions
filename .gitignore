@@ -1,0 +1,58 @@
+# ---- Data: never commit recordings ----
+data/*
+!data/README.md
+results/*
+!results/README.md
+
+# Common raw / large data formats anywhere in the repo
+*.c3d
+*.trc
+*.mvnx
+*.xdf
+*.edf
+*.bdf
+*.vhdr
+*.vmrk
+*.eeg
+*.fif
+*.set
+*.fdt
+*.mat
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.parquet
+*.tdms
+*.avi
+*.mp4
+*.zip
+*.7z
+
+# ---- Local configuration ----
+configs/*.local.*
+.env
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+
+# ---- MATLAB ----
+*.asv
+*.mex*
+slprj/
+codegen/
+
+# ---- Editors and OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
