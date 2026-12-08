@@ -26,6 +26,14 @@ sit-to-stand, stand-to-walk, walk-to-turn, walk, stand, sit.
 Each folder has its own README with more detail. New folders are welcome as the
 project grows; add a short README when you create one.
 
+## Branches
+
+- `main` holds tested, final code.
+- All day-to-day work happens on `dev`. Commit and push to `dev`.
+- When a piece of work is finished and checked, merge `dev` into `main`.
+- Keep commits small, with clear messages.
+- Pull before you start working (`git pull`).
+
 ## Data
 
 Raw and processed data do not live in this repository. Keep them on the lab
