@@ -1,0 +1,22 @@
+# IMU (Xsens MTw Awinda) modality: requirements for xsens_imu_lsl_gui.py
+# Python 3.10 (64-bit) on Windows. It MUST be 3.10: the Xsens SDK wheel is built
+# only for CPython 3.10 (cp310, Requires-Python >=3.10,<3.11).
+# Versions taken from the working .venv (Python 3.10.11).
+#
+# Install on the recording computer (from this folder):
+#   py -3.10 -m venv .venv
+#   .venv\Scripts\activate
+#   pip install -r requirements.txt
+#   pip install vendor\xsensdeviceapi-2022.2.0-cp310-none-win_amd64.whl
+#
+# NOT installable from PyPI (must be copied in by hand, see README.md):
+#   - vendor/xsensdeviceapi-2022.2.0-cp310-none-win_amd64.whl (Xsens Device API,
+#     Movella EULA, not redistributable, git-ignored). It bundles its own DLLs.
+#   - tkinter ships with the python.org installer (keep "tcl/tk and IDLE" ticked).
+#   - liblsl ships inside the pylsl wheel, so no separate install.
+
+# --- LSL streaming ---
+pylsl==1.18.2
+
+# --- Required by pylsl and by xsensdeviceapi ---
+numpy==1.26.4

@@ -29,6 +29,8 @@ results/*
 *.mp4
 *.zip
 *.7z
+*.mtb
+mtb_backup/
 
 # ---- Local configuration ----
 configs/*.local.*
@@ -36,6 +38,8 @@ configs/*.local.*
 
 # ---- Vendor SDK files (licensed, copied in locally) ----
 acquisition/devices/emg_delsys/resources/
+acquisition/devices/imu_xsens/vendor/
+*.whl
 
 # ---- Python ----
 __pycache__/
